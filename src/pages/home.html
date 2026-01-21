@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <title>Cafe Kiosk</title>
+    <style>
+      body {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        flex-direction: column;
+        height: 100vh;
+        margin: 0;
+        font-size: 40px;
+        font-weight: bold;
+        background: #f2ebe3;
+      }
+
+      h1 {
+        font-size: 40px;
+        margin-bottom: 50px;
+      }
+
+      .start-btn {
+        padding: 20px 60px;
+        font-size: 32px;
+        background: #1c1c1c;
+        color: white;
+        border: none;
+        border-radius: 20px;
+        cursor: pointer;
+      }
+    </style>
+  </head>
+  <body>
+    <img src="../img/logo.jpg" class="logo">
+    <h1>YOUN's coffee</h1>
+    <br>
+    <button class = "start-btn" id = "startBtn">주문하기</button>
+    <script>
+        document.getElementById("startBtn").addEventListener("click", () => {
+            window.location.href = "menu_list.html?category=coffee";
+        });
+    </script>
+  </body>
+</html>

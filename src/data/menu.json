@@ -1,0 +1,76 @@
+{
+    "menu": [
+        {
+            "id" : 1,
+            "name" : "아메리카노",
+            "basePrice": 3000,
+            "category": "coffee",
+            "image" : "../img/americano.jpg",
+            "options": {
+                "size" : ["Small", "Medium", "Large"],
+                "temperature": ["HOT", "ICE"],
+                "extrashot": true
+            }
+        },
+        {
+            "id" : 2,
+            "name" : "카페라떼",
+            "basePrice": 4000,
+            "category": "coffee",
+            "image" : "../img/latte.jpg",
+            "options": {
+                "size" : ["Small", "Medium", "Large"],
+                "temperature": ["HOT", "ICE"],
+                "extrashot": true
+            }
+        },
+        {
+            "id" : 3,
+            "name" : "바닐라라떼",
+            "basePrice": 4500,
+            "category": "coffee",
+            "image" : "../img/vanilla.jpg",
+            "options": {
+                "size" : ["Small", "Medium", "Large"],
+                "temperature": ["HOT", "ICE"],
+                "extrashot": false
+            }
+        },
+        {
+            "id" : 4,
+            "name" : "초코라떼",
+            "basePrice": 4500,
+            "category": "beveridge",
+            "image" : "../img/choco.jpg",
+            "options": {
+                "size" : ["Small", "Medium", "Large"],
+                "temperature": ["HOT", "ICE"],
+                "extrashot": false
+            }
+        },
+        {
+            "id" : 5,
+            "name" : "딸기라떼",
+            "basePrice": 4500,
+            "category": "beveridge",
+            "image" : "../img/berrylatte.jpg",
+            "options": {
+                "size" : ["Small", "Medium", "Large"],
+                "temperature": ["ICE"],
+                "extrashot": false
+            }
+        },
+        {
+            "id" : 6,
+            "name" : "치즈케이크",
+            "basePrice": 6500,
+            "category": "dessert",
+            "image" : "../img/cheesecake.jpg",
+            "options": {
+                "size" : [],
+                "temperature": [],
+                "extrashot": false
+            }
+        }
+    ]
+}

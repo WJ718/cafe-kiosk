@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>메뉴 옵션 선택</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 40px;
+      background: #f2ebe3;
+      font-family: sans-serif;
+    }
+
+    #backBtn {
+      font-size: 22px;
+      background: #444;
+      color: white;
+      border: none;
+      padding: 10px 20px;
+      border-radius: 10px;
+      cursor: pointer;
+      margin-bottom: 20px;
+    }
+
+    .menu-info-box {
+      display: flex;
+      gap: 30px;
+      margin-bottom: 40px;
+    }
+
+    .menu-info-box img {
+      width: 260px;
+      height: 260px;
+      border-radius: 20px;
+      object-fit: cover;
+    }
+
+    .menu-text {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+
+    .menu-text h2 {
+      margin: 0 0 10px 0;
+      font-size: 32px;
+    }
+
+    .menu-text .base-price {
+      font-size: 28px;
+      color: #333;
+    }
+
+    .option-section {
+      margin-bottom: 30px;
+    }
+
+    .option-title {
+      font-size: 26px;
+      margin-bottom: 15px;
+      font-weight: bold;
+    }
+
+    .option-buttons {
+      display: flex;
+      gap: 20px;
+    }
+
+    .option-btn {
+      padding: 15px 30px;
+      background: #ffffff;
+      border: 2px solid #ccc;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 22px;
+    }
+
+    .option-btn.active {
+      background: #1c1c1c;
+      color: white;
+      border-color: #1c1c1c;
+    }
+
+    .shot-control {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .shot-btn {
+      width: 50px;
+      height: 50px;
+      border: none;
+      font-size: 30px;
+      background: #333;
+      color: white;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    #shotCount {
+      font-size: 28px;
+      width: 40px;
+      text-align: center;
+    }
+
+    #totalPrice {
+      font-size: 32px;
+      font-weight: bold;
+      margin-top: 20px;
+    }
+
+    #addCartBtn {
+      margin-top: 30px;
+      width: 100%;
+      padding: 20px;
+      font-size: 28px;
+      background: #3c3c3c;
+      color: white;
+      border: none;
+      border-radius: 20px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+
+<body>
+
+  <button id="backBtn"> ← </button>
+
+  <div class="menu-info-box">
+    <img id="menuImage" src="">
+    <div class="menu-text">
+      <h2 id="menuName">메뉴 이름</h2>
+      <div class="base-price" id="basePrice">0원</div>
+    </div>
+  </div>
+
+  <!-- 온도 선택 -->
+  <div class="option-section" id="temperatureSection">
+    <div class="option-title">온도 선택</div>
+    <div class="option-buttons" id="temperatureOptions"></div>
+  </div>
+
+  <!-- 사이즈 선택 -->
+  <div class="option-section" id="sizeSection">
+    <div class="option-title">사이즈 선택</div>
+    <div class="option-buttons" id="sizeOptions"></div>
+  </div>
+
+  <!-- 샷 추가 -->
+  <div class="option-section" id="shotSection">
+    <div class="option-title">샷 추가</div>
+
+    <div class="shot-control">
+      <button class="shot-btn" id="shotMinus">-</button>
+      <span id="shotCount">0</span>
+      <button class="shot-btn" id="shotPlus">+</button>
+    </div>
+
+    <div style="margin-top:10px; color:#555;">샷당 +500원</div>
+  </div>
+
+  <!-- 총 가격 -->
+  <div id="totalPrice">총 가격: 0원</div>
+
+  <!-- 장바구니 -->
+  <button id="addCartBtn">장바구니 담기</button>
+
+  <script src="../js/detail.js"></script>
+</body>
+</html>
