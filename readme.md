@@ -39,7 +39,7 @@
 
 ![savedata](./screenshot/codes/savedata.png)
 ![savedata](./screenshot/codes/savedata2.png)
-[!db](./screenshot/codes/db.png)
+![db](./screenshot/codes/db.png)
 
 -결제 확정 시 주문 번호, 장바구니 목록, 총 금액을 서버로 전송, DB에 저장
 - fetch POST 요청을 사용하여 주문 데이터를 JSON 형태로 전달
