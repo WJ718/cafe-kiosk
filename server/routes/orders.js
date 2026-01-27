@@ -5,7 +5,6 @@ const router = express.Router();
 module.exports = (Order) => {
   router.post("/", async (req, res) => {
     const { orderNumber, items, totalPrice } = req.body;
-    
     try {
       await Order.create({
         orderNumber,
