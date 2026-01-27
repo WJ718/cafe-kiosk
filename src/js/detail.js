@@ -7,6 +7,10 @@ let selectedTemperature = null;
 let selectedSize = null;
 let selectedShot = 0;
 
+let hasTemperatureOption = false;
+let hasSizeOption = false;
+let hasShotOption = false;
+
 const sizePriceMap = {
   "Small" : 0,
   "Medium" : 300,
@@ -24,6 +28,22 @@ fetch("../data/menu.json")
   .then(data => {
     // id에 해당하는 메뉴 찾기
     menuData = data.menu.find(item => item.id === menuId);
+
+    hasTemperatureOption = menuData.options.temperature.length > 0;
+    hasSizeOption = menuData.options.size.length > 0;
+    hasShotOption = menuData.options.shot?.length > 0;
+
+    if (!hasTemperatureOption) {
+      document.getElementById("temperatureSection").style.display = "none";
+    }
+
+    if (!hasSizeOption) {
+      document.getElementById("sizeSection").style.display = "none";
+    }
+
+    if (!hasShotOption) {
+      document.getElementById("shotSection").style.display = "none";
+    }
 
     // 기본정보 표시
     document.getElementById("menuImage").src = menuData.image;
@@ -104,7 +124,8 @@ function updateTotalPrice() {
 // 장바구니 담기
 document.getElementById("addCartBtn").addEventListener("click", () => {
   // 선택 안했을 때?
-  if (!selectedTemperature || !selectedSize) {
+  if ((hasTemperatureOption && !selectedTemperature) || 
+  (hasSizeOption && !selectedSize)) {
     alert("옵션을 모두 선택해주세요");
     return;
   }
@@ -116,8 +137,8 @@ document.getElementById("addCartBtn").addEventListener("click", () => {
   const item = {
     id: menuData.id,
     name: menuData.name,
-    size: selectedSize,
-    temperature: selectedTemperature,
+    size: hasSizeOption ? selectedSize: "없음",
+    temperature: hasTemperatureOption ? selectedTemperature : "없음",
     shot: selectedShot,
     price: Number(
       document.getElementById("totalPrice").textContent
