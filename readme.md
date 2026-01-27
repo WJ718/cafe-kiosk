@@ -25,7 +25,24 @@
 ---
 
 ### 주요 코드
+![cart](./screenshot/codes/cart.png)
 
+- 메뉴 선택 시 장바구니에 저장되는 단일 상품 객체 구조
+- 디저트 메뉴처럼 옵션이 없는 경우에도 오류가 발생하지 않도록  
+  옵션 존재 여부에 따라 기본 문자열("없음")을 저장하도록 설계
+- 가격 정보는 화면에 표시된 총 가격을 문자열 처리 후 숫자로 변환하여 저장<br>
+  
+![cart2](./screenshot/codes/cart2.png)
+
+- 장바구니 데이터를 LocalStorage에 저장
+- 페이지 이동 이후에도 주문 상태가 유지되도록 구현<br>
+
+![savedata](./screenshot/codes/savedata.png)
+![savedata](./screenshot/codes/savedata2.png)
+[!db](./screenshot/codes/db.png)
+
+-결제 확정 시 주문 번호, 장바구니 목록, 총 금액을 서버로 전송, DB에 저장
+- fetch POST 요청을 사용하여 주문 데이터를 JSON 형태로 전달
 
 ---
 
@@ -34,6 +51,6 @@
 <img src="./screenshot/menu.png"/>
 <img src="./screenshot/select.png"/>
 <img src="./screenshot/pay.png"/>
-<img src="./screenshot/receipt.png"/>
+<img src="./screenshot/reciept.png"/>
 
 ---
