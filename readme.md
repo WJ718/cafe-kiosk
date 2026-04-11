@@ -1,4 +1,4 @@
-# Cafe Kiosk Program (웹 기반 카페 키오스크)
+# Cafe Kiosk Program (웹 기반 키오스크 프로그램)
 
 ### 주제: Cafe Kiosk Program (메뉴 주문 · 옵션 선택 · 결제 시뮬레이션)
 
